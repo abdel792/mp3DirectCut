@@ -140,7 +140,7 @@ Bu eklenti aşağıdaki komutları sunar:
 
 ## 20240326.0.0 İçin Değişiklikler
 
-* nvda-2024.1 için uyumluluk güncellendi.;
+* NVDA-2024.1 için uyumluluk desteği güncellendi.;
 * İndirme bağlantısı readme dosyasından kaldırıldı, gelecekteki güncellemeler için indirme bağlantısı artık yalnızca eklenti mağazasından (add-on store) edinilebilecek.
 
 ## 20231229.0.0 İçin Değişiklikler ##
@@ -172,14 +172,14 @@ Bu eklenti aşağıdaki komutları sunar:
 
 ## Sürüm 20.12 İçin Değişiklik ##
 
-* mp3DirectCut'ın son sürümleri için kayıt ve oynatma sırasında konuşmanın durdurulması sağlandı;
+* Mp3DirectCut'ın son sürümleri için kayıt ve oynatma sırasında konuşmanın durdurulması sağlandı;
 * Python 3 kullanan yeni NVDA sürümleri için kalan sürenin okunması düzeltildi.
 
 ## Sürüm 19.02 İçin Değişiklik ##
 
-* nvda 2018.2 sürümünden beri mevcut olan ayarlar paneline eklenti yapılandırması eklendi;
+* NVDA 2018.2 sürümünden beri mevcut olan ayarlar paneline eklenti ayarları eklendi;
 * Sürüm numaralandırması YY.AA (2 haneli yıl, ardından bir nokta, ardından 2 haneli ay) biçimi kullanılarak değiştirildi;
-* nvda 2019.1 sürümünden itibaren ortaya çıkan yeni eklenti sürüm numaralandırma biçimiyle uyumluluk eklendi.
+* NVDA 2019.1 sürümünden itibaren ortaya çıkan yeni eklenti sürüm numaralandırma biçimiyle uyumluluk sağlandı.
 
 ## Sürüm 4.0 İçin Değişiklik ##
 
@@ -229,7 +229,7 @@ Bu eklenti aşağıdaki komutları sunar:
 
 ## Sürüm 1.1 İçin Değişiklik ##
 
-* mp3DirectCut kategorisinin Girdi Hareketleri'ne dahil edilebilmesi sağlandı;
+* Mp3DirectCut kategorisinin Girdi Hareketleri'ne dahil edilebilmesi sağlandı;
 
     * Bunlar yalnızca mp3DirectCut programı kullanılırken görünür olacaktır.
 
